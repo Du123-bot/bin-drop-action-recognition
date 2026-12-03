@@ -1,1 +1,1 @@
-# bin-drop-action-recognition
+# Rubbish in garbage bin ?
